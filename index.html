@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>은서의 자동화 연구소</title>
+  <meta name="description" content="귀찮은 일은 컴퓨터에게! 반복 업무를 더 편하게 만드는 방법을 찾고 있는 은서의 공간이에요.">
+
+  <!-- 카카오톡·페이스북 등 링크 미리보기 (OG 태그) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="은서의 자동화 연구소">
+  <meta property="og:title" content="은서의 자동화 연구소">
+  <meta property="og:description" content="귀찮은 일은 컴퓨터에게! 반복 업무를 더 편하게 만드는 방법을 찾고 있어요.">
+  <meta property="og:url" content="https://dustnr44-maker.github.io/">
+  <meta property="og:image" content="https://dustnr44-maker.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="은서의 자동화 연구소 - 귀찮은 일은 컴퓨터에게!">
+  <meta property="og:locale" content="ko_KR">
+
+  <!-- X(트위터) 미리보기 -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="은서의 자동화 연구소">
+  <meta name="twitter:description" content="귀찮은 일은 컴퓨터에게! 반복 업무를 더 편하게 만드는 방법을 찾고 있어요.">
+  <meta name="twitter:image" content="https://dustnr44-maker.github.io/og-image.png">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --pink: #FFD1DC;
+      --lavender: #E0C3FC;
+      --sky: #C2E9FB;
+      --ink: #4A3B78;
+      --soft: #6B5A9A;
+      --muted: #8E82B0;
+      --card: rgba(255, 255, 255, .72);
+      --line: rgba(255, 255, 255, .9);
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      min-height: 100vh;
+      font-family: "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+      color: var(--ink);
+      background: linear-gradient(135deg, var(--pink) 0%, var(--lavender) 50%, var(--sky) 100%) fixed;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 16px;
+      line-height: 1.6;
+    }
+    .wrap { width: 100%; max-width: 560px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 44px 32px 36px;
+      text-align: center;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: 0 20px 60px rgba(74, 59, 120, .12);
+    }
+    .avatar {
+      width: 112px; height: 112px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #fff;
+      box-shadow: 0 8px 24px rgba(74, 59, 120, .18);
+    }
+    .tag {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: #fff;
+      color: #8B6FC0;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .12em;
+    }
+    h1 { margin: 12px 0 4px; font-size: clamp(26px, 7vw, 34px); font-weight: 700; }
+    .sub { margin: 0; color: var(--soft); font-size: 17px; }
+    .intro { margin: 22px 0 0; color: var(--soft); font-size: 15px; }
+    .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 22px; }
+    .chip {
+      padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 500;
+      background: #fff; border: 1px solid var(--line);
+    }
+    .chip.p { background: #FFE6EC; }
+    .chip.l { background: #F0E4FE; }
+    .chip.s { background: #E2F4FD; }
+    .section { margin-top: 30px; text-align: left; }
+    .section h2 {
+      font-size: 13px; font-weight: 700; letter-spacing: .1em;
+      color: var(--muted); margin: 0 0 10px;
+    }
+    .list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+    .list li {
+      background: #fff; border-radius: 14px; padding: 12px 16px; font-size: 15px;
+      display: flex; gap: 10px; align-items: flex-start;
+    }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      margin-top: 32px; padding: 13px 26px;
+      border-radius: 999px; background: var(--ink); color: #fff;
+      text-decoration: none; font-weight: 500; font-size: 15px;
+      transition: transform .15s ease, box-shadow .15s ease;
+    }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(74, 59, 120, .25); }
+    .btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+    .btn svg { width: 18px; height: 18px; fill: currentColor; }
+    footer { text-align: center; margin-top: 20px; font-size: 13px; color: var(--soft); }
+    @media (max-width: 420px) {
+      .card { padding: 36px 20px 28px; border-radius: 24px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .btn { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <img class="avatar" src="https://avatars.githubusercontent.com/u/287854453?v=4&s=240" alt="은서 프로필 사진">
+      <div><span class="tag">WORKFLOW AUTOMATION</span></div>
+      <h1>은서의 자동화 연구소</h1>
+      <p class="sub">귀찮은 일은 컴퓨터에게! 🎀</p>
+
+      <p class="intro">
+        반복되는 일을 더 편하게 만드는 방법을 찾고 있는 직장인이에요.<br>
+        AI와 함께 코딩을 배우면서, 내 업무를 도와줄 작은 도구들을 만들고 있어요.
+      </p>
+
+      <div class="chips">
+        <span class="chip p">💗 업무 자동화</span>
+        <span class="chip l">💜 AI와 함께 코딩</span>
+        <span class="chip s">💙 GitHub 입문</span>
+      </div>
+
+      <div class="section">
+        <h2>🌷 이런 걸 좋아해요</h2>
+        <ul class="list">
+          <li><span>🔁</span><span>매일 반복하는 일을 자동으로 처리하기</span></li>
+          <li><span>📊</span><span>흩어진 데이터를 한눈에 보기 좋게 정리하기</span></li>
+          <li><span>🤖</span><span>AI에게 일을 맡기고 더 중요한 일에 집중하기</span></li>
+        </ul>
+      </div>
+
+      <a class="btn" href="https://github.com/dustnr44-maker">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        GitHub 프로필 보기
+      </a>
+    </section>
+    <footer>© 2026 은서 · dustnr44-maker</footer>
+  </main>
+</body>
+</html>
